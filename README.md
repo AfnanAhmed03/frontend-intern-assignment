@@ -19,6 +19,6 @@ https://frontend-intern-assignment-sigma.vercel.app/
 * **Result Calculation:** Automatic score computation with success/failure states.
 
 ## Setup Instructions
-1. Clone the repo: `git clone [REPO_URL]`
+1. Clone the repo: `git clone https://frontend-intern-assignment-sigma.vercel.app/`
 2. Install dependencies: `npm install`
 3. Run locally: `npm run dev`
